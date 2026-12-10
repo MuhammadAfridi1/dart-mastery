@@ -1,24 +1,16 @@
 # Dart Mastery
 
-This repository contains small, runnable Dart examples for the CS-314 Mobile Application Development Lab at UET Peshawar.
-
-The examples progress from language fundamentals to exception handling, object-oriented programming, null safety, extensions, mixins, enums, and asynchronous programming. Each file is intentionally focused on one concept so students can run it, read it, and modify it.
+Small, runnable Dart examples that progress from language fundamentals to object-oriented programming, null safety and asynchronous code. Each file focuses on a single concept so it can be run, read and modified on its own.
 
 ## Running an example
 
-Open a terminal in the repository root and run a file by quoting its path when needed:
+From the repository root:
 
 ```bash
-dart run Dart-Mastery/01_dart_basics/01_variables.dart
+dart run 01_dart_basics/01_variables.dart
 ```
 
-For example, exception handling can be practiced with:
-
-```bash
-dart run Dart-Mastery/01_dart_basics/06_exception_handling.dart
-```
-
-All folders and Dart files use lowercase snake_case names so they work cleanly with terminal commands and scripts.
+All folders and files use lowercase snake_case names so they work cleanly in the terminal.
 
 ## Suggested order
 
@@ -31,6 +23,4 @@ All folders and Dart files use lowercase snake_case names so they work cleanly w
 7. `07_null_safety`
 8. `08_async_programming`
 
-Exception handling is introduced in `01_dart_basics/06_exception_handling.dart` and is also practiced in Lab 02 through the Student Marks Analyzer.
-
-These examples support the Week 02 and Week 03 lab tasks. Students should still complete the exercises and mini-projects in the course lab documents rather than copying the examples unchanged.
+Exception handling is introduced in `01_dart_basics/06_exception_handling.dart`.
